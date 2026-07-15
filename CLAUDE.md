@@ -1,5 +1,7 @@
 # LifeLog — 開発コンテキスト
 
+> **⚠️ 本リポジトリは開発終了・クローズ済みです（2026-07-13）。** 実装は `kumacha666/apps` の `apps/lifelog/` へ移行済み（`https://honeypawlab.com/lifelog/`）。以下は旧実装の記録として残す。
+
 ## アプリ概要
 日常の細かな記録を毎日つけるライフログ＋ライフコーチ PWA。
 
@@ -57,6 +59,6 @@
 
 ## リポジトリ構成（プロジェクト横断）
 - `kumacha666/ai-workspace` (private)：ブレスト・設計・非公開作業
-- `kumacha666/apps` (public)：今後の公開アプリ置き場
-- `kumacha666/lifelog` (public)：本アプリ（既存のまま維持）
+- `kumacha666/apps` (public)：今後の公開アプリ置き場。本アプリの実装は `apps/lifelog/` へ移行済み
+- `kumacha666/lifelog` (public)：**クローズ済み**。開発終了、以後の変更は `apps/lifelog/` 側で行う
 - セッション開始時は ai-workspace + apps（+ 必要に応じて個別リポジトリ）を接続
